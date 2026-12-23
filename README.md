@@ -36,7 +36,7 @@ Table 2 of the Cirbo paper lists the AIG classes of sizes 9, 10 and 11 only as "
 
 Truth tables: 8-bit integers, bit t is the value on row t, and input x_v reads bit v of t. Outputs are normalised to 0 on row 0 (output negation is free).
 
-**Other differences.** In the 630 classes where some output equals an input, the database circuits spend one extra AND gate on each such output (for 624 classes the minimum is exactly "database size − number of such outputs"). This looks like a modelling difference (an input apparently cannot be passed straight to an output), not an error in the database. Six further classes are smaller even after this correction (for example `0x0a, 0x50, 0xcc`: 4 → 2).
+**Other differences.** All remaining differences (630 classes) are classes in which some output equals an input. Cirbo's SAT circuit search (`cirbo/synthesis/circuit_search.py`) requires every output to be computed at an internal gate, so an output equal to an input needs one or two extra AND gates there, while here it costs nothing. Re-solving these 630 classes with the rule "every output is an AND gate" gives exactly the database value for all 630, so they are a modelling difference, not an error in the database.
 
 **Exact size distribution of the 7,433 classes with no output equal to an input:** 3:31, 4:167, 5:587, 6:1,310, 7:2,070, 8:2,007, 9:1,034, 10:222, 11:5. So the maximum AIG size among these classes is 11, attained by exactly 5 classes:
 `0x16 0x18 0x6a`, `0x16 0x18 0x92`, `0x18 0x36 0x6a`, `0x18 0x36 0x6c`, `0x1e 0x6a 0xc6` (each k = 10 UNSAT proof 104–147 MB, about 3–4 minutes to solve).

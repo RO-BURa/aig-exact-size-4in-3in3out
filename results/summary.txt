@@ -1,0 +1,17 @@
+4-input NPN classes done: 222 of 222; mismatches with Krinkin's table: []
+  distribution: [(0, 2), (1, 1), (2, 2), (3, 7), (4, 9), (5, 24), (6, 30), (7, 61), (8, 45), (9, 37), (10, 4)]
+  every lower bound DRAT-checked: True
+  classes with no output equal to an input: 7433; improved: [(7866, ['0x16', '0x18', '0x34'], 10, 9), (8061, ['0x18', '0x36', '0x96'], 11, 10)]
+  classes with an output equal to an input: 630; opt == db_size - (number of such outputs) for 624; exceptions: [(209, ['0x0a', '0x50', '0xcc'], 4, 2), (231, ['0x0a', '0xa0', '0xcc'], 4, 2), (241, ['0x0a', '0xaa', '0xcc'], 4, 1), (797, ['0x0a', '0x5a', '0xcc'], 5, 3), (937, ['0xaa', '0xcc', '0xf0'], 5, 0), (2406, ['0x3c', '0xaa', '0xcc'], 6, 3)]
+3-input 3-output classes done: 8063
+  database size 3: 43 classes -> exact sizes {1: 1, 2: 11, 3: 31}
+  database size 4: 212 classes -> exact sizes {1: 1, 2: 5, 3: 39, 4: 167}
+  database size 5: 683 classes -> exact sizes {0: 1, 3: 4, 4: 91, 5: 587}
+  database size 6: 1470 classes -> exact sizes {3: 1, 4: 7, 5: 152, 6: 1310}
+  database size 7: 2243 classes -> exact sizes {5: 1, 6: 172, 7: 2070}
+  database size 8: 2115 classes -> exact sizes {6: 2, 7: 106, 8: 2007}
+  database size 9: 1068 classes -> exact sizes {8: 35, 9: 1033}
+  database size 10: 223 classes -> exact sizes {9: 2, 10: 221}
+  database size 11: 6 classes -> exact sizes {10: 1, 11: 5}
+  every lower bound DRAT-checked: True
+  improved over the database: 632 classes

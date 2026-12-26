@@ -1,3 +1,21 @@
+> **선행 연구 안내 (2026-12-26 추가).** 이 저장소의 두 값은 Luiz Antonio Busnello 가 먼저 발표했습니다.
+> 4입력 함수 0x1669, 0x166b 의 최소 AIG 크기 10 은 Zenodo doi:10.5281/zenodo.23329385 (2026-10-12),
+> 3입력 3출력 7,433류의 최소 크기 검산과 두 류 개선은 Zenodo doi:10.5281/zenodo.23375519 (2026-10-14) 에
+> 있습니다. 그쪽은 k = 9 증명 파일(수 GB)을 함께 올리지 않았고, DRAT 증명은 일부 호출과 표본에만 있습니다.
+>
+> 이 저장소는 그 결과를 모르고 진행한 독립 재현입니다. 값은 그쪽과 겹칩니다. 이 저장소에만 있는 것은
+> 최적보다 작은 모든 k 에 대한 하한 전부의 DRAT 검사, 대칭 깨기 규칙 덕분에 25–40배 작은 증명
+> (k = 9 에서 103 MB, 197 MB)과 그 파일의 배포, 건전성 논증 문서입니다.
+>
+> *Prior work.* Both results were published earlier by Luiz Antonio Busnello: opt(0x1669) =
+> opt(0x166b) = 10 (Zenodo, doi:10.5281/zenodo.23329385, 2026-10-12) and the exact-synthesis audit of
+> the 7,433 three-input three-output classes with two improved classes (Zenodo,
+> doi:10.5281/zenodo.23375519, 2026-10-14). That work did not ship the k = 9 proof files and gives
+> DRAT proofs only for some calls and a sample. This repository is an independent reproduction made
+> without knowledge of that work; the values overlap. New here are DRAT checks of every lower bound,
+> proofs 25-40 times smaller (103 MB and 197 MB at k = 9) that are actually distributed, and a
+> written soundness argument.
+
 # Exact AIG sizes of small Boolean functions: all 222 NPN classes of 4-input functions and all 3-input 3-output functions
 
 Calculations and writing were done with the help of AI Assistant (2026-12-23). Korean version: [README.ko.md](README.ko.md).
